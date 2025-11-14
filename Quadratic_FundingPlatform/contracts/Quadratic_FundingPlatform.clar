@@ -49,7 +49,6 @@
     distributed: bool
   }
 )
-
 ;; Projects in each round
 (define-map projects
   uint
