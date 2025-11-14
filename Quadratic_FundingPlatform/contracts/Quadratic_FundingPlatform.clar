@@ -431,7 +431,6 @@
     error (err error)
   )
 )
-
 ;; Withdraw matching pool if round is cancelled
 (define-public (withdraw-matching-pool (round-id uint))
   (let
