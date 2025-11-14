@@ -207,7 +207,6 @@
     (ok round-id)
   )
 )
-
 ;; Start a funding round
 (define-public (start-round (round-id uint))
   (let
