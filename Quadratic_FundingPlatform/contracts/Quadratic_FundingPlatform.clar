@@ -288,7 +288,6 @@
     (ok project-id)
   )
 )
-
 ;; Approve a project (admin only)
 (define-public (approve-project (project-id uint))
   (let
