@@ -72,7 +72,6 @@
     contribution-block: uint
   }
 )
-
 ;; Track all projects in a round
 (define-map round-projects
   uint
