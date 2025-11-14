@@ -364,7 +364,6 @@
 )
 
 ;; Distribution functions
-
 ;; Distribute matching funds using quadratic funding
 (define-public (distribute-matching (round-id uint) (project-ids (list 200 uint)))
   (let
