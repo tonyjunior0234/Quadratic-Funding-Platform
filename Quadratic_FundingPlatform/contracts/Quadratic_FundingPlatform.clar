@@ -227,7 +227,6 @@
     (ok true)
   )
 )
-
 ;; End a funding round
 (define-public (end-round (round-id uint))
   (let
