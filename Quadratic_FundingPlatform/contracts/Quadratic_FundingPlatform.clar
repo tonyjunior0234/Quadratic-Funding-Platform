@@ -168,7 +168,6 @@
 )
 
 ;; Administrative functions
-
 ;; Create a new funding round
 (define-public (create-round 
   (name (string-ascii 100))
