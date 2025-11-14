@@ -77,7 +77,6 @@
   uint
   (list 200 uint)
 )
-
 ;; Track user's projects
 (define-map user-projects
   principal
