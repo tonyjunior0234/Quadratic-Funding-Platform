@@ -141,7 +141,6 @@
 (define-read-only (get-user-round-total (user principal) (round-id uint))
   (default-to u0 (map-get? user-round-contributions { user: user, round-id: round-id }))
 )
-
 ;; Calculate quadratic funding match for a project
 ;; Formula: (sum of sqrt(contributions))^2
 (define-read-only (calculate-project-qf-score (project-id uint))
